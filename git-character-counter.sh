@@ -7,7 +7,7 @@ echo "================================================="
 echo ""
 
 ### Definition
-fm="^(---|uid|title|aliases|date|update|tags|draft)" # Ignore Front Matter
+fm="^(---|uid|title|aliases|date|update|tags|draft|<!--)" # Ignore Front Matter etc...
 wcOpt="-m" # wc option
 countUnit="Characters"
 from="@" # HEAD
